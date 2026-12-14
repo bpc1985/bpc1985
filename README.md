@@ -1,8 +1,8 @@
 # Hi there, I'm [Hung Ho](https://bpc1985.github.io/) 👋
 
-**Full-Stack Developer** based in Espoo, Finland 🇫🇮
+**Full-Stack Developer & Software Consultant** based in Espoo, Finland 🇫🇮
 
-I build scalable, high-performance web applications with a focus on clean code, modern architectures, and great user experiences.
+I build and deploy web applications using React, Next.js, and TypeScript. My work spans frontend architecture and API development, and I collaborate with clients, users, and engineering teams to clarify requirements and improve applications based on feedback.
 
 ## 🚀 What I'm Working On
 
