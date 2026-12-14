@@ -6,7 +6,8 @@ I build scalable, high-performance web applications with a focus on clean code, 
 
 ## 🚀 What I'm Working On
 
-- Full-stack Developer building intelligent automation tools and web applications
+- **Vkit:** Building Vkit’s internal ERP system across the frontend and backend, and developing client websites with a focus on frontend performance.
+- **HoaVN.vn:** Developing a multivendor flower marketplace with a storefront for shoppers and tools for local florists and growers to manage products, inventory, and orders.
 
 ## 💼 Professional Experience
 
